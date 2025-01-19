@@ -1,5 +1,3 @@
-# ODEModel
-
 ## Overview
 
 The `ODEModel` class provides a concrete implementation of an ODE system model, allowing users to define, manipulate, and evaluate systems of ordinary differential equations (ODEs). It extends the abstract base class `ODEModelBase` to enforce a consistent interface and structure.
